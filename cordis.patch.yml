@@ -1,0 +1,6 @@
+# Inserts the universal file preview bundle. The Host half is empty; every
+# renderer lives in the browser module (`./client`).
+- insert:
+    - id: universal-file-preview
+      name: '@local/dsh-universal-preview'
+      config: {}

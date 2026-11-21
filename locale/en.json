@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Universal file preview",
+    "description": "Previews legacy-encoded text (GBK/GB18030, UTF-16), any binary file as a hex dump, and font files, in the right Sidebar. Covers the file types whose built-in preview reports that the format cannot be shown yet.",
+    "detail": "docs/DETAIL.md"
+  }
+}
