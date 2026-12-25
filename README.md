@@ -2,6 +2,8 @@
 
 给 DeepSeek Harness 右侧栏的「文件预览」补上三类内置打不开的文件：**老编码文本**（GBK/GB18030、UTF-16）、**任意二进制**（十六进制只读视图）、**字体**（试排）。所有视图只读，不改写文件。
 
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/lovcoxin/dsh-plugin-universal-preview)
+
 ## 它解决什么
 
 DSH 内置的文件预览只接受严格 UTF-8 文本；遇到 GBK 等编码时，读文件这一层就会失败，界面统一显示「该格式文件暂时无法预览」——看起来像「格式不支持」，实际是编码问题。同时，内置预览对视频、压缩包、可执行文件等后缀直接判定为不可预览。
